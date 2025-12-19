@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALPINE Workshop - Analysis of Pathogens & Inference of Epidemics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="brand-icon">🏔️</span>
+                <span class="brand-text">ALPINE Workshop</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#schedule" class="nav-link">Schedule</a></li>
+                <li><a href="#topics" class="nav-link">Topics</a></li>
+                <li><a href="#instructors" class="nav-link">Instructors</a></li>
+                <li><a href="#registration" class="nav-link">Register</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="workshop-badge">ALPINE 2026</div>
+                <h1 class="hero-title">11th Bayesian Phylodynamics Development Workshop</h1>
+                <p class="hero-subtitle">Research Workshop & Hackathon • Collaborative coding, hands-on analysis, and cutting-edge phylodynamic research</p>
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <span class="meta-icon">📅</span>
+                        <span>March 16-19, 2026</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">📍</span>
+                        <span>San Virgilio, Italy</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">👥</span>
+                        <span>Limited to 20 in-person participants<br>to maximize interactivity.<br>No virtual option is avilable.</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#registration" class="btn btn-primary">Registration Opening Soon</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">About the Workshop & Hackathon</h2>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="lead">
+                        An intensive 5-day research workshop and hackathon bringing together researchers, developers, and 
+                        practitioners to advance the field of genomic epidemiology and Bayesian phylodynamics through 
+                        collaborative coding, method development, and hands-on data analysis.
+                    </p>
+                    <p>
+                        This is not a traditional training course. Participants will work in small teams on real research 
+                        challenges, develop new analytical approaches, contribute to open-source tools, and tackle cutting-edge 
+                        problems in pathogen genomics. Expect intense collaboration, late-night coding sessions, and breakthrough insights.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <div class="highlight-icon">💻</div>
+                            <h3>Hackathon Format</h3>
+                            <p>Collaborative coding sprints on real research problems and tool development</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">🔬</div>
+                            <h3>Research-Driven</h3>
+                            <p>Work on cutting-edge problems with world-leading researchers</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">🤝</div>
+                            <h3>Team Projects</h3>
+                            <p>Build networks, contribute to open-source, and produce publishable results</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="section schedule-section">
+        <div class="container">
+            <h2 class="section-title">Workshop Schedule</h2>
+            <p class="section-subtitle">A 5-day research sprint combining tutorials, hackathon sessions, and collaborative projects</p>
+            
+            <div class="schedule-grid">
+                <div class="schedule-day">
+                    <div class="day-header">
+                        <span class="day-number">Day 1</span>
+                        <span class="day-title">Kickoff & Team Formation</span>
+                    </div>
+                    <ul class="day-topics">
+                        <li>Welcome and research lightning talks</li>
+                        <li>Current challenges in phylodynamics</li>
+                        <li>Project pitch sessions</li>
+                        <li>Team formation and initial coding</li>
+                    </ul>
+                </div>
+
+                <div class="schedule-day">
+                    <div class="day-header">
+                        <span class="day-number">Day 2</span>
+                        <span class="day-title">Methods Deep Dive</span>
+                    </div>
+                    <ul class="day-topics">
+                        <li>Advanced Bayesian phylodynamics</li>
+                        <li>Novel model development strategies</li>
+                        <li>Hackathon: Algorithm implementation</li>
+                        <li>Evening: Group work sessions</li>
+                    </ul>
+                </div>
+
+                <div class="schedule-day">
+                    <div class="day-header">
+                        <span class="day-number">Day 3</span>
+                        <span class="day-title">Hackathon Sprint</span>
+                    </div>
+                    <ul class="day-topics">
+                        <li>Full-day coding and analysis</li>
+                        <li>Tool development workshops</li>
+                        <li>Data integration challenges</li>
+                        <li>Progress check-ins with mentors</li>
+                    </ul>
+                </div>
+
+                <div class="schedule-day">
+                    <div class="day-header">
+                        <span class="day-number">Day 4</span>
+                        <span class="day-title">Integration & Testing</span>
+                    </div>
+                    <ul class="day-topics">
+                        <li>Method validation and benchmarking</li>
+                        <li>Real-world dataset applications</li>
+                        <li>Code review and optimization</li>
+                        <li>Preparation for presentations</li>
+                    </ul>
+                </div>
+
+                <div class="schedule-day">
+                    <div class="day-header">
+                        <span class="day-number">Day 5</span>
+                        <span class="day-title">Showcase & Synthesis</span>
+                    </div>
+                    <ul class="day-topics">
+                        <li>Team project presentations</li>
+                        <li>Results discussion and feedback</li>
+                        <li>Publication planning sessions</li>
+                        <li>Future collaboration networking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section id="topics" class="section topics-section">
+        <div class="container">
+            <h2 class="section-title">Research Areas & Hackathon Challenges</h2>
+            
+            <div class="topics-grid">
+                <div class="topic-card">
+                    <div class="topic-icon">🧬</div>
+                    <h3>Pipeline Development</h3>
+                    <p>Build automated workflows for large-scale genomic surveillance and real-time outbreak analysis.</p>
+                    <div class="topic-tools">
+                        <span class="tool-tag">Nextflow</span>
+                        <span class="tool-tag">Snakemake</span>
+                        <span class="tool-tag">Docker</span>
+                    </div>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-icon">🌳</div>
+                    <h3>Novel Method Development</h3>
+                    <p>Implement and test new phylodynamic models, inference algorithms, and statistical approaches.</p>
+                    <div class="topic-tools">
+                        <span class="tool-tag">BEAST</span>
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">R</span>
+                    </div>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-icon">⏰</div>
+                    <h3>Molecular Clock Dating</h3>
+                    <p>Time-calibrated phylogenies using tip dates and relaxed molecular clock models for temporal inference.</p>
+                    <div class="topic-tools">
+                        <span class="tool-tag">BEAST</span>
+                        <span class="tool-tag">TreeTime</span>
+                        <span class="tool-tag">LSD2</span>
+                    </div>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-icon">📊</div>
+                    <h3>Population Dynamics</h3>
+                    <p>Inferring changes in effective population size over time using coalescent and birth-death models.</p>
+                    <div class="topic-tools">
+                        <span class="tool-tag">Skyline plots</span>
+                        <span class="tool-tag">BDSKY</span>
+                        <span class="tool-tag">MASCOT</span>
+                    </div>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-icon">🗺️</div>
+                    <h3>Visualization Tools</h3>
+                    <p>Create interactive dashboards and visualization packages for phylodynamic results.</p>
+                    <div class="topic-tools">
+                        <span class="tool-tag">D3.js</span>
+                        <span class="tool-tag">Shiny</span>
+                        <span class="tool-tag">Plotly</span>
+                    </div>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-icon">🔗</div>
+                    <h3>Data Integration</h3>
+                    <p>Combine genomic, epidemiological, and mobility data for comprehensive transmission analysis.</p>
+                    <div class="topic-tools">
+                        <span class="tool-tag">APIs</span>
+                        <span class="tool-tag">Databases</span>
+                        <span class="tool-tag">ML pipelines</span>
+                    </div>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-icon">🧮</div>
+                    <h3>Statistical Framework</h3>
+                    <p>Bayesian inference, MCMC methods, model selection, and hypothesis testing in phylodynamics.</p>
+                    <div class="topic-tools">
+                        <span class="tool-tag">Tracer</span>
+                        <span class="tool-tag">Model testing</span>
+                        <span class="tool-tag">Bayes factors</span>
+                    </div>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-icon">🎯</div>
+                    <h3>Software Contributions</h3>
+                    <p>Contribute to major open-source phylodynamics tools and create reusable packages.</p>
+                    <div class="topic-tools">
+                        <span class="tool-tag">GitHub</span>
+                        <span class="tool-tag">CI/CD</span>
+                        <span class="tool-tag">Documentation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructors Section -->
+    <section id="instructors" class="section instructors-section">
+        <div class="container">
+            <h2 class="section-title">Organising Committee</h2>
+            <p class="section-subtitle"></p>
+            
+            <div class="instructors-grid">
+                <div class="instructor-card">
+                    <div class="instructor-avatar">👨‍💻</div>
+                    <h3 class="instructor-name">Dr. Martha Nelson</h3>
+                    <p class="instructor-title">Staff Scientist</p>
+                    <p class="instructor-affiliation">NLM, NIH, Bethesda USA</p>
+                    <p class="instructor-bio">
+                        
+                    </p>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="instructor-avatar">👨‍💻</div>
+                    <h3 class="instructor-name">Prof. Philippe Lemey</h3>
+                    <p class="instructor-title">Professor of Procrastination</p>
+                    <p class="instructor-affiliation">KU Leuven, Belgium</p>
+                    <p class="instructor-bio">
+                    </p>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="instructor-avatar">👨‍💻</div>
+                    <h3 class="instructor-name">Prof. Marc Suchard</h3>
+                    <p class="instructor-title">Professor of Biostatistics</p>
+                    <p class="instructor-affiliation">UCLA, USA</p>
+                    <p class="instructor-bio">
+                    </p>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="instructor-avatar">👨‍💻</div>
+                    <h3 class="instructor-name">Prof. Andrew Rambaut</h3>
+                    <p class="instructor-title">Professor of Molecular Evolution</p>
+                    <p class="instructor-affiliation">University of Edinburgh
+                    </p>
+                    <p class="instructor-bio">
+                    </p>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="instructor-avatar">👨‍💻</div>
+                    <h3 class="instructor-name">Dr. Alice Fusaro</h3>
+                    <p class="instructor-title"></p>
+                    <p class="instructor-affiliation">Istituto Zooprofilattico Sperimentale delle Venezie
+                    </p>
+                    <p class="instructor-bio">
+                    </p>
+                </div>
+
+                <div class="instructor-card">
+                    <div class="instructor-avatar">👨‍💻</div>
+                    <h3 class="instructor-name">Prof. Guy Baele</h3>
+                    <p class="instructor-title">Associate Professor</p>
+                    <p class="instructor-affiliation">KU Leuven, Belgium
+                    </p>
+                    <p class="instructor-bio">
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration" class="section registration-section">
+        <div class="container">
+            <div class="registration-content">
+                <div class="registration-info">
+                    <h2 class="section-title">Registration</h2>
+                    <p class="lead">
+                        Join us for this intensive research workshop and hackathon. Registration will open shortly with limited places available.
+                    </p>
+                    
+                    <div class="pricing-cards">
+                        <div class="pricing-card">
+                            <h3>Academic</h3>
+                            <div class="price">£850</div>
+                            <ul class="price-features">
+                                <li>Full workshop access</li>
+                                <li>Course materials</li>
+                                <li>Coffee breaks & lunch</li>
+                                <li>Certificate of completion</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-card featured">
+                            <div class="featured-badge">Early Bird</div>
+                            <h3>Students/Postdocs</h3>
+                            <div class="price">£450</div>
+                            <ul class="price-features">
+                                <li>Full workshop access</li>
+                                <li>Course materials</li>
+                                <li>Coffee breaks & lunch</li>
+                                <li>Certificate of completion</li>
+                                <li>50% discount!</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-card">
+                            <h3>Industry</h3>
+                            <div class="price">£1,500</div>
+                            <ul class="price-features">
+                                <li>Full workshop access</li>
+                                <li>Course materials</li>
+                                <li>Coffee breaks & lunch</li>
+                                <li>Certificate of completion</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="requirements">
+                        <h3>Prerequisites & What to Expect</h3>
+                        <ul>
+                            <li>Strong programming skills (Python/R/Java) required</li>
+                            <li>Experience with phylogenetics and/or genomic data</li>
+                            <li>Bring your own laptop and be ready to code intensively</li>
+                            <li>Collaborative mindset and willingness to tackle hard problems</li>
+                            <li>Potential for publishable outcomes from projects</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="registration-form-container">
+                    <form class="registration-form" id="registrationForm">
+                        <h3>Expression of Interest</h3>
+                        <p class="form-note" style="margin-bottom: 1.5rem; text-align: center; color: var(--primary-color);">
+                            Registration will open shortly. Submit your details to be notified.
+                        </p>
+                        
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="affiliation">Affiliation *</label>
+                            <input type="text" id="affiliation" name="affiliation" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">Registration Category *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select category</option>
+                                <option value="student">PhD Student/Postdoc</option>
+                                <option value="academic">Faculty/Researcher</option>
+                                <option value="industry">Industry/Government</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="skills">Programming Skills *</label>
+                            <select id="skills" name="skills" required>
+                                <option value="">Select level</option>
+                                <option value="intermediate">Intermediate (some experience)</option>
+                                <option value="advanced">Advanced (proficient coder)</option>
+                                <option value="expert">Expert (tool developer)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="project">Research interests / Project ideas *</label>
+                            <textarea id="project" name="project" rows="4" required placeholder="What research questions or tools would you like to work on?"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Notify Me When Registration Opens</button>
+                        <p class="form-note">* Required fields</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: workshop@phylodynamics.org</p>
+                    <p>Phone: +44 (0) 131 650 5000</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Location</h4>
+                    <p>School of Biological Sciences</p>
+                    <p>University of Edinburgh</p>
+                    <p>Edinburgh, EH9 3FL, UK</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ALPINE Workshop (Analysis of Pathogens & Inference of Epidemics). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
